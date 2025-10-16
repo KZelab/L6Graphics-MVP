@@ -1,0 +1,5 @@
+﻿  TriangleTime.cpp
+C:\Users\n.morgan\OneDrive - University of Wales Trinity Saint David\Desktop\Graphics\TriangleTime\TriangleTime\TriangleTime.cpp(232,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  TriangleTime.vcxproj -> C:\Users\n.morgan\OneDrive - University of Wales Trinity Saint David\Desktop\Graphics\TriangleTime\x64\Debug\TriangleTime.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
